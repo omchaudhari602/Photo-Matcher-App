@@ -1,0 +1,119 @@
+/* General Reset and Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Light gray background */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: #007bff; /* Primary brand color (Blue) */
+    color: white;
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/* Main Card Container */
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* Form and Elements */
+.container h2 {
+    color: #007bff;
+    margin-top: 0;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* File Input Styling */
+input[type="file"] {
+    border: 2px dashed #ccc;
+    padding: 20px;
+    width: 100%;
+    max-width: 350px;
+    border-radius: 8px;
+    background-color: #fafafa;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+input[type="file"]::file-selector-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background-color: #0056b3;
+}
+
+/* Submit Button Styling */
+input[type="submit"] {
+    background-color: #28a745; /* Green for action */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    width: 100%;
+    max-width: 350px;
+}
+
+input[type="submit"]:hover {
+    background-color: #1e7e34;
+}
+
+/* Message Styling */
+.message {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #fff3cd; /* Light warning color */
+    color: #856404; /* Dark warning text */
+    border: 1px solid #ffeeba;
+    font-weight: bold;
+}
+
+/* Footer Styling */
+footer {
+    margin-top: auto; /* Pushes the footer to the bottom */
+    padding: 15px 0;
+    color: #6c757d;
+    font-size: 0.9em;
+    width: 100%;
+    text-align: center;
+}s

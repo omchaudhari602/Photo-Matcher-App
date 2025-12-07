@@ -1,0 +1,7 @@
+Flask
+Pillow
+fpdf2
+##D:\PhotoMatchApp\.venv\Scripts\pip.exe install Flask
+##D:\PhotoMatchApp\.venv\Scripts\pip.exe install Pillow
+
+##D:\PhotoMatchApp\.venv\Scripts\pip.exe install fpdf2

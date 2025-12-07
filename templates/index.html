@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Matcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2.0">
+    
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+</head>
+<body>
+    
+    <header>
+        <h1>Photo Match Pro</h1>
+    </header>
+
+    <main class="container">
+        <h2>Upload Photo for Match Analysis</h2>
+        
+        {% if message %}
+            <div class="message">
+                <p>{{ message }}</p>
+            </div>
+        {% endif %}
+
+        <form method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept="image/*" required>
+            <input type="submit" value="Match and Generate PDF">
+        </form>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 PhotoMatch Pro. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
